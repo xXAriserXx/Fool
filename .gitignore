@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Swift / Swift Package Manager
+.build/
+Packages/
+Package.resolved
+xcuserdata/
+DerivedData/
+
+# Generic
+*.swp
+*.lock

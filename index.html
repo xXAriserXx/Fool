@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Locked</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app" class="container">
+        <div class="glass-panel">
+            <div class="lock-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-lock"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <h1>SYSTEM LOCKED</h1>
+            <p class="subtitle">Enter passphrase to unlock</p>
+            
+            <div class="output-area">
+                <span id="prank-output" class="typing-text"></span><span class="cursor">|</span>
+            </div>
+        </div>
+        
+        <div id="success-message" class="hidden">
+            <h1>ACCESS GRANTED</h1>
+            <p>System Unlocked</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
